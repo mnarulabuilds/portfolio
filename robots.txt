@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mnarulabuilds.github.io/portfolio/sitemap.xml

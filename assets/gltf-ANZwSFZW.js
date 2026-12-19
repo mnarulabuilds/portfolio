@@ -1,0 +1,1 @@
+import{m as e,r as t}from"./three-BwCPo-bD.js";var n=[`THREE.Clock: This module has been deprecated`],r=(e,t,...n)=>console[e](t,...n);e(function(e=r){return(t,r,...i)=>{let a=typeof r==`string`?r:``;t===`warn`&&n.some(e=>a.startsWith(e))||e(t,r,...i)}}());function i(e){return t(e,!1,!0)}export{i as t};
