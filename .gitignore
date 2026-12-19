@@ -24,3 +24,7 @@ dist-ssr
 *.sw?
 
 .env
+coverage
+.vite
+dev-dist
+.sync-*

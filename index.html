@@ -1,36 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Mayank Narula | Full Stack &amp; Machine Learning Engineer</title>
+    <meta
+      name="description"
+      content="Mayank Narula is a Full Stack & Machine Learning Engineer in New Delhi with 8+ years building production web platforms with React, TypeScript, Node.js and Python, and shipping applied ML (NLP, computer vision, forecasting)."
+    />
+    <meta name="author" content="Mayank Narula" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="%SITE_URL%" />
 
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/images/fav.png" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020a2e" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="format-detection" content="telephone=no" />
 
-  <!-- SEO Meta Tags -->
-  <title>Mayank Narula | Frontend Engineer & 3D Portfolio</title>
-  <meta name="description"
-    content="Portfolio of Mayank Narula, a Frontend Engineer specializing in React, Three.js, and modern web experiences. Explore projects and 3D visualizations." />
-  <meta name="keywords" content="Mayank Narula, Frontend Engineer, React, Three.js, 3D Portfolio, Web Developer" />
+    <link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="%BASE_URL%favicon-64.png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
 
-  <!-- Performance Optimization -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Mayank Narula" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="%SITE_URL%" />
+    <meta property="og:title" content="Mayank Narula | Full Stack & Machine Learning Engineer" />
+    <meta
+      property="og:description"
+      content="Full stack platforms and applied machine learning, from model to production UI. Explore projects, experience and skills."
+    />
+    <meta property="og:image" content="%SITE_URL%og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Mayank Narula, Full Stack and Machine Learning Engineer"
+    />
+    <meta property="profile:first_name" content="Mayank" />
+    <meta property="profile:last_name" content="Narula" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@drizzlyDots" />
+    <meta name="twitter:title" content="Mayank Narula | Full Stack & Machine Learning Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full stack platforms and applied machine learning, from model to production UI."
+    />
+    <meta name="twitter:image" content="%SITE_URL%og-image.jpg" />
 
-  <!-- Preload critical assets -->
-  <link rel="preload" href="/models/optimized-room.glb" as="fetch" crossorigin="anonymous" />
-  <link rel="preload" href="/images/bg.png" as="image" />
+    <!-- Self-hosted, preloaded variable font: no third-party request on the critical path. -->
+    <link
+      rel="preload"
+      href="%BASE_URL%fonts/mona-sans-latin-wght.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
 
-  <style>
-    /* Ensure root is not collapsing to improve CLS */
-    #root {
-      min-height: 100vh;
-    }
-  </style>
-</head>
+    <!-- Hero visual (pre-rendered 3D scene) is the LCP candidate: discover it early. -->
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%images/hero-room-1100.webp"
+      imagesrcset="%BASE_URL%images/hero-room-640.webp 640w, %BASE_URL%images/hero-room-1100.webp 1100w"
+      imagesizes="(min-width: 1024px) 50vw, 100vw"
+      fetchpriority="high"
+    />
 
-<body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
-</body>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "%SITE_URL%#person",
+            "name": "Mayank Narula",
+            "jobTitle": "Full Stack & Machine Learning Engineer",
+            "url": "%SITE_URL%",
+            "email": "mailto:mayankn07.work@gmail.com",
+            "image": "%SITE_URL%og-image.jpg",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "New Delhi",
+              "addressCountry": "IN"
+            },
+            "worksFor": { "@type": "Organization", "name": "Apollo 24/7" },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Delhi Technological University"
+            },
+            "knowsAbout": [
+              "Full Stack Development",
+              "Machine Learning",
+              "Natural Language Processing",
+              "Computer Vision",
+              "React",
+              "TypeScript",
+              "Node.js",
+              "Python",
+              "Three.js"
+            ],
+            "sameAs": [
+              "https://github.com/mnarulabuilds",
+              "https://www.linkedin.com/in/mayanknarula96",
+              "https://x.com/drizzlyDots",
+              "https://www.facebook.com/Mayank96/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "%SITE_URL%#website",
+            "url": "%SITE_URL%",
+            "name": "Mayank Narula, Portfolio",
+            "inLanguage": "en",
+            "author": { "@id": "%SITE_URL%#person" }
+          }
+        ]
+      }
+    </script>
 
+    <style>
+      /* Critical paint: correct background before CSS/JS arrive (no white flash). */
+      html {
+        background: #020a2e;
+        color: #f2f7ff;
+      }
+      #root {
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>
+      <div
+        style="
+          max-width: 40rem;
+          margin: 4rem auto;
+          padding: 0 1.25rem;
+          font-family: system-ui, sans-serif;
+          line-height: 1.6;
+        "
+      >
+        <h1>Mayank Narula, Full Stack &amp; Machine Learning Engineer</h1>
+        <p>
+          I build production web platforms with React, TypeScript, Node.js and Python, and ship
+          applied machine learning as product features. This site needs JavaScript for its
+          interactive content.
+        </p>
+        <p>
+          <a href="https://github.com/mnarulabuilds">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/mayanknarula96">LinkedIn</a> ·
+          <a href="mailto:mayankn07.work@gmail.com">mayankn07.work@gmail.com</a>
+        </p>
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
