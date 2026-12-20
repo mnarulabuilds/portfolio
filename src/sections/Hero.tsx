@@ -56,6 +56,7 @@ const Hero = () => {
 
         <div className="hero-visual">
           <LazyScene
+            priority
             label="Interactive 3D model of a developer’s workspace"
             fallbackImage={asset("images/hero-room-1100.webp")}
             fallbackSrcSet={responsiveSrcSet("images/hero-room", [640, 1100])}

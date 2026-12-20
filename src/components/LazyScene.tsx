@@ -15,6 +15,7 @@ export type SceneRenderProps = Readonly<{
 
 type LazySceneProps = Readonly<{
   label: string;
+  priority?: boolean;
   /** Static image shown while loading, when 3D is off, or if WebGL fails. */
   fallbackImage?: string;
   fallbackSrcSet?: string;
@@ -37,6 +38,7 @@ type LazySceneProps = Readonly<{
  */
 const LazyScene = ({
   label,
+  priority = false,
   fallbackImage,
   fallbackSrcSet,
   fallbackSizes,
@@ -61,6 +63,7 @@ const LazyScene = ({
   const fallback = (
     <SceneFallback
       label={label}
+      priority={priority}
       imageSrc={fallbackImage}
       imageSrcSet={fallbackSrcSet}
       imageSizes={fallbackSizes}

@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 
 type SceneFallbackProps = Readonly<{
   label: string;
+  priority?: boolean;
   imageSrc?: string;
   imageSrcSet?: string;
   imageSizes?: string;
@@ -18,6 +19,7 @@ type SceneFallbackProps = Readonly<{
  */
 const SceneFallback = ({
   label,
+  priority = false,
   imageSrc,
   imageSrcSet,
   imageSizes,
@@ -33,6 +35,8 @@ const SceneFallback = ({
         alt={label}
         width={112}
         height={112}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : "auto"}
         decoding="async"
       />
     ) : (
